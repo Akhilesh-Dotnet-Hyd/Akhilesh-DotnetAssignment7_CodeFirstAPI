@@ -1,0 +1,6 @@
+@DotnetAssignment7_CodeFirstAPI_HostAddress = http://localhost:5097
+
+GET {{DotnetAssignment7_CodeFirstAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
